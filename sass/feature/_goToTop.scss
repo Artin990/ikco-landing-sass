@@ -1,0 +1,19 @@
+.goTop {
+  display: none;
+  position: fixed;
+  bottom: 40px;
+  right: 5%;
+  z-index: 100000000;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  padding: 9px;
+  border-radius: 1000px;
+  width: 60px;
+  backdrop-filter: blur(2px);
+  transition: $transition-base;
+
+  &:hover {
+    opacity: 30%;
+  }
+}
