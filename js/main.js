@@ -14,31 +14,31 @@ const cars = [
     id: "soren",
     name: "IKCO Soren Elx 4",
     price: 850000000,
-    image: "/assets/images/cars/_iran_khodro_soren_elx_4-removebg-preview.png",
+    image: "./assets/images/cars/_iran_khodro_soren_elx_4-removebg-preview.png",
   },
   {
     id: "arisan",
     name: "IKCO Arisan",
     price: 920000000,
-    image: "/assets/images/cars/arisan.png",
+    image: "./assets/images/cars/arisan.png",
   },
   {
     id: "reera",
     name: "IKCO Reera",
     price: 1200000000,
-    image: "/assets/images/cars/photo1770997513-removebg-preview.png",
+    image: "./assets/images/cars/photo1770997513-removebg-preview.png",
   },
   {
     id: "peugeot405",
     name: "Peugeot 405",
     price: 680000000,
-    image: "/assets/images/cars/photo1770997122-removebg-preview.png",
+    image: "./assets/images/cars/photo1770997122-removebg-preview.png",
   },
   {
     id: "peugeot207",
     name: "Peugeot 207",
     price: 750000000,
-    image: "/assets/images/cars/144344989659264606-removebg-preview.png",
+    image: "./assets/images/cars/144344989659264606-removebg-preview.png",
   },
 ];
 
